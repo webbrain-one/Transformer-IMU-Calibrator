@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <h1>Transformer IMU Calibrator: Dynamic On-body IMU Calibration for Inertial Motion Capture</h1>
@@ -42,6 +44,8 @@ Implementation of our SIGGRAPH 2025 paper "Transformer IMU Calibrator: Dynamic O
 [train.py](./train.py): TIC Network training.
 
 [eval.py](./eval.py): Run our dynamic calibration on dataset and calculate OME, AME and R_G'G/R_BS Error.
+
+[data_preprocess.py](./data_preprocess.py): Preprocesses AMASS and DIP-IMU datasets for synthetic data generation.
 
 ## Synthesized Dataset for training
 
